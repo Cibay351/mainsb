@@ -376,7 +376,7 @@ if os then
         Sleep(1000)
         SendPacket(2, "action|wrench\n|netid|"..GetLocal().netid.."\n")
         timeLeft = FTime(data.remainingSb * 3 * 60)
-        console("cheat = "..data.cheat)
+        console("cheat = "..tostring(data.cheat))
         Sleep(1000)
         AddHook('OnVariant', 'variant', onvariant)
         Sleep(1000)
@@ -478,6 +478,7 @@ if os then
                 end
             else
                 appliedSettings = false
+                Sleep(1000)
             end
         end
         Sleep(1000)
