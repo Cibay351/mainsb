@@ -1,8 +1,6 @@
 -- SCRIPT BROADCAST BY MAYORI X MEKANIK 
 -- MEMBUAT AUTO BUY CHEAT
 
-RemoveHooks()
-
 colors = {"`2", "`9", "`6", "`9", "`5", "`e", "`c", "`^", "`o", "`$"}
 emotes = {"(wl)", "(yes)", "(no)", "(love)", "(oops)", "(shy)", "(wink)", "(tongue)", "(agree)", "(Sleep)", "(punch)", "(music)", "(build)", "(megaphone)", "(sigh)", "(mad)", "(wow)", "(dance)", "(see-no-evil)", "(bheart)", "(heart)", "(grow)", "(gems)", "(kiss)", "(gtoken)", "(lol)", "(smile)", "(cool)", "(cry)", "(vend)", "(bunny)", "(cactus)", "(pine)", "(peace)", "(terror)", "(troll)", "(evil)", "(fireworks)", "(football)", "(alien)", "(party)", "(pizza)", "(clap)", "(song)", "(ghost)", "(nuke)", "(halo)", "(turkey)", "(gift)", "(cake)", "(heartarrow)", "(lucky)", "(shamrock)", "(grin)", "(ill)", "(eyes)", "(weary)", "(moyai)", "(plead)"}
 
