@@ -473,7 +473,8 @@ if os then
         else
             SendPacket(3, "action|quit_to_exit")
         end
-        RemoveHooks()
+        RemoveHook('variant')
+        RemoveHook('sendpacket')
     else
         tolay("`9Turn On API OS, MakeRequest, and GUI To Run The Script!")
         console("`9Turn On API OS, MakeRequest, and GUI To Run The Script!")
