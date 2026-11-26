@@ -358,6 +358,8 @@ if os then
         Sleep(1000)
         SendPacket(2, "action|wrench\n|netid|"..GetLocal().netid.."\n")
         timeLeft = FTime(data.remainingSb * 3 * 60)
+        Sleep(2000)
+        AddHook('OnDraw', 'gui', GUI)
         console("cheat = "..tostring(data.cheat))
         Sleep(1000)
         AddHook('OnVariant', 'variant', onvariant)
