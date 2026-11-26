@@ -1,22 +1,6 @@
 -- SCRIPT BROADCAST BY MAYORI X MEKANIK 
 -- MEMBUAT AUTO BUY CHEAT
 
-local user = "https://raw.githubusercontent.com/Cibay351/DataBaseBuyerMayori/refs/heads/main/whitelistedsb.json"
-
-data = {
-    succes = false,
-    tgems = " `9Gems",
-    totalGemsUsed = 0,
-    totalBgemsUsed = 0,
-    gemsUsed = 0,
-    gemsLeft = 0,
-    BgemsUsed = 0,
-    BgemsLeft = 0,
-    worldName = GetWorld().name,
-    remainingSb = countSb - startSb,
-    name = GetLocal().name:match("%S+"),
-    cheat = true
-}
 RemoveHooks()
 
 colors = {"`2", "`9", "`6", "`9", "`5", "`e", "`c", "`^", "`o", "`$"}
@@ -60,7 +44,7 @@ function checkWhitelist()
     end
 end
 
-if not checkWhitelist then
+if not checkWhitelist() then
     RemoveHooks()
     return
 end
