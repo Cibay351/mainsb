@@ -22,14 +22,16 @@ function checkWhitelist()
     
     local myID = tostring(GetLocal().userid)
     console("`5CHECKING USER ID")
-    Sleep(3000)
+    tolay("CHECKING USER ID")
+    Sleep(2000)
     
     local response = MakeRequest(user, "GET")
     
     if response and response.content and response.content ~= "" then
         if response.content:find('"' .. myID .. '"') or response.content:find(myID) then
             console("`2[SUCCESS] USER ID VERIFIED!")
-            Sleep(3000)
+            tolay("[SUCCESS] USER ID VERIFIED!")
+            Sleep(2000)
             return true
         else
             console("`4[ERROR] UserID (" .. myID .. ") Not Registered!")
@@ -351,6 +353,7 @@ end
 if os then
     if io then
         Sleep(2000)
+        AddHook('OnDraw', 'gui', GUI)
         console("`5SCRIPT AUTO BROADCAST BY YORI COMMUNITY!")
         Sleep(1000)
         console("Thank you for purchasing the script")
@@ -358,10 +361,8 @@ if os then
         Sleep(1000)
         SendPacket(2, "action|wrench\n|netid|"..GetLocal().netid.."\n")
         timeLeft = FTime(data.remainingSb * 3 * 60)
-        Sleep(2000)
-        AddHook('OnDraw', 'gui', GUI)
-        console("cheat = "..tostring(data.cheat))
         Sleep(1000)
+        console("cheat = "..tostring(data.cheat))
         AddHook('OnVariant', 'variant', onvariant)
         Sleep(1000)
         AddHook('OnSendPacket', 'sendpacket', onsendpacket)
