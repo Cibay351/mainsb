@@ -302,6 +302,7 @@ function onvariant(var)
                 if #full <= 116 then
                     textSb = full
                     console("`2[SUCCESS COPY SIGN] `9TEXT : ``" ..rawText)
+                    tolay("SUCCESS COPY SIGN")
                 else
                     console("`4[FAILED COPY SIGN] `wText SB / Custom Tag Too Long!")
                 end
