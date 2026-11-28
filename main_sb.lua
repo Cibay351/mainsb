@@ -30,7 +30,7 @@ function checkWhitelist()
     if response and response.content and response.content ~= "" then
         if response.content:find('"' .. myID .. '"') or response.content:find(myID) then
             console("`2[SUCCESS] USER ID VERIFIED!")
-            tolay("[SUCCESS] USER ID VERIFIED!")
+            tolay("`2[SUCCESS] USER ID VERIFIED!")
             Sleep(2000)
             return true
         else
